@@ -7,7 +7,7 @@ import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 const deployedContracts = {
   11155111: {
     Balloons: {
-      address: "0xfdf452f208fd577d1f8f6bb4aa9b7256f9e5a3cb",
+      address: "0x5e7e239258817ede1187c6c139f23ad4970c1570",
       abi: [
         {
           type: "constructor",
@@ -324,10 +324,10 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 11500409,
+      deployedOnBlock: 11508021,
     },
     DEX: {
-      address: "0xfce4140f099f8c36fb85d44adbae9777dff606f0",
+      address: "0xa204bd70ebcaf084a95f109c60c483705d93873e",
       abi: [
         {
           type: "constructor",
@@ -619,13 +619,13 @@ const deployedContracts = {
               internalType: "address",
             },
             {
-              name: "ethOutput",
+              name: "tokensInput",
               type: "uint256",
               indexed: false,
               internalType: "uint256",
             },
             {
-              name: "tokenInput",
+              name: "ethOutput",
               type: "uint256",
               indexed: false,
               internalType: "uint256",
@@ -635,7 +635,7 @@ const deployedContracts = {
         },
         {
           type: "error",
-          name: "DEXAlreadyInitialized",
+          name: "DexAlreadyInitialized",
           inputs: [],
         },
         {
@@ -719,7 +719,7 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 11500409,
+      deployedOnBlock: 11508021,
     },
   },
 } as const;
